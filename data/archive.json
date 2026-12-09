@@ -1,5 +1,11 @@
 [
   {
+    "issue": "2026-W49",
+    "weekStart": "2026-11-30",
+    "weekEnd": "2026-12-06",
+    "file": "data/issues/2026-W49.json"
+  },
+  {
     "issue": "2026-W48",
     "weekStart": "2026-11-23",
     "weekEnd": "2026-11-29",
